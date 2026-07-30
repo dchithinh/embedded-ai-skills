@@ -1,0 +1,4 @@
+interface:
+  display_name: "Embedded C Pattern Selector"
+  short_description: "Pick the right embedded C pattern."
+  default_prompt: "Use $embedded-c-pattern-selector to assess this embedded C problem, choose the best pattern, justify it, and implement accordingly."
